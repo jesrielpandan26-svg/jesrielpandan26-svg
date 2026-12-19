@@ -1,56 +1,47 @@
-# Hi, I'm Jesriel Dave Pandan 👋
+<a href="https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/">
+  <img src="https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/og-image.png?v=3" alt="Jesriel Dave Pandan" width="100%">
+</a>
 
-**Aspiring full-stack developer** · 2nd-year BSIT student at Caraga State University – Cabadbaran Campus
+<br>
 
-I build complete, user-friendly web applications, from clean front ends to the databases behind them. I turn ideas into working software, one project at a time.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=8B949E&vCenter=true&width=520&lines=2nd-year+BSIT+%40+CSU+Cabadbaran;building+stuff+for+the+web;currently+learning+React+%2B+Laravel" alt="2nd-year BSIT @ CSU Cabadbaran">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesriel-dave-pandan-a79165453/)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jesrielpandan26@gmail.com)
+```bash
+$ cat about.txt
+bsit student at caraga state university, cabadbaran campus.
+i like building things that actually work, front to back.
 
----
+$ cat now.txt
+learning react and laravel
+shipping small projects, one at a time
 
-### 🚀 Projects
+$ ls ~/projects
+staysync/  climbex/  portfolio/  billionaire-game/
+```
 
-| Project | What it is | Built with | Links |
-|---|---|---|---|
-| **StaySync** | Boarding house management: rooms, tenants, rent payments, requests and an archive, with separate owner and tenant dashboards | Python, Flask, OOP | [Live demo](https://staysync-demo.onrender.com) · [Code](https://github.com/jesrielpandan26-svg/staysync-system) |
-| **Climbex** | A marketplace where Mobile Legends players hire verified, rated pilots, with online payment held until the customer confirms (school project) | PHP 8, MySQL, PayMongo | [Live demo](https://climbex.gamer.gd) |
-| **Portfolio** | My personal site, with light and dark mode and a mobile-friendly layout | React, Vite | [Live site](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/) · [Code](https://github.com/jesrielpandan26-svg/JESRIEL-portfolio) |
-| **Who Wants to Be a Billionaire** | A quiz game that runs in the console | Java | [Code](https://github.com/jesrielpandan26-svg/-who-wants-to-be-a-billionaire-console-game) |
+### stuff i've built
 
-> The StaySync demo runs on a free plan, so the first visit can take up to a minute to wake up.
+**[StaySync](https://staysync-demo.onrender.com)** &nbsp;·&nbsp; Python, Flask<br>
+A boarding house system. The owner handles rooms, tenants, rent and repair requests; tenants log in to check their room and bill.<br>
+[live demo](https://staysync-demo.onrender.com) · [code](https://github.com/jesrielpandan26-svg/staysync-system)<br>
+<sub>free hosting, so give it up to a minute to wake up</sub>
 
----
+**[Climbex](https://climbex.gamer.gd)** &nbsp;·&nbsp; PHP, MySQL, PayMongo<br>
+School project with my groupmate. A marketplace where Mobile Legends players hire verified pilots, and the payment is held until the climb is done.<br>
+[live demo](https://climbex.gamer.gd)
 
-### 🛠️ Tech stack
+**[Portfolio](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/)** &nbsp;·&nbsp; React, Vite<br>
+My site. Black and white, light and dark mode, works on phones.<br>
+[visit](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/) · [code](https://github.com/jesrielpandan26-svg/JESRIEL-portfolio)
 
-**Front end**
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
+**[Who Wants to Be a Billionaire](https://github.com/jesrielpandan26-svg/-who-wants-to-be-a-billionaire-console-game)** &nbsp;·&nbsp; Java<br>
+A quiz game in the console. One of my first projects.
 
-**Back end & databases**
-![PHP](https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-000000?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white)
+### what i use
 
-**Tools**
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=vscodium&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-000000?style=flat-square&logo=xampp&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-000000?style=flat-square&logo=netlify&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,python,flask,java,mysql,git,github,vscode&perline=13" alt="HTML, CSS, JavaScript, React, PHP, Laravel, Python, Flask, Java, MySQL, Git, GitHub, VS Code">
 
----
+### say hi
 
-### 🌱 Currently learning
-- **React:** components, props and state
-- **Laravel:** the basics and MVC structure
-
-### 📫 Reach me
-Open to internships, projects and collaborations. The best way to reach me is by [email](mailto:jesrielpandan26@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/jesriel-dave-pandan-a79165453/).
+open to internships and small projects.<br>
+[email](mailto:jesrielpandan26@gmail.com) · [linkedin](https://www.linkedin.com/in/jesriel-dave-pandan-a79165453/) · [portfolio](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/)
