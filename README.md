@@ -4,44 +4,34 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=8B949E&vCenter=true&width=520&lines=2nd-year+BSIT+%40+CSU+Cabadbaran;building+stuff+for+the+web;currently+learning+React+%2B+Laravel" alt="2nd-year BSIT @ CSU Cabadbaran">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=8B949E&vCenter=true&width=560&lines=Full-Stack+Web+Developer;BSIT+%C2%B7+Caraga+State+University;PHP+%C2%B7+MySQL+%C2%B7+Python+%C2%B7+React" alt="Full-Stack Web Developer">
 
-```bash
-$ cat about.txt
-bsit student at caraga state university, cabadbaran campus.
-i like building things that actually work, front to back.
+## About
 
-$ cat now.txt
-learning react and laravel
-shipping small projects, one at a time
+I'm Jesriel Dave Pandan, a second-year BS Information Technology student at Caraga State University – Cabadbaran Campus. I build complete web applications, from the interface to the database, and I've shipped projects in PHP, Python and React. I'm open to internships and project work.
 
-$ ls ~/projects
-staysync/  climbex/  portfolio/  billionaire-game/
-```
-
-### stuff i've built
+## Projects
 
 **[StaySync](https://staysync-demo.onrender.com)** &nbsp;·&nbsp; Python, Flask<br>
-A boarding house system. The owner handles rooms, tenants, rent and repair requests; tenants log in to check their room and bill.<br>
-[live demo](https://staysync-demo.onrender.com) · [code](https://github.com/jesrielpandan26-svg/staysync-system)<br>
-<sub>free hosting, so give it up to a minute to wake up</sub>
+Boarding house management system with separate owner and tenant portals. Handles rooms, tenants, rent payments, maintenance requests and a 30-day archive.<br>
+[Live demo](https://staysync-demo.onrender.com) · [Source code](https://github.com/jesrielpandan26-svg/staysync-system)<br>
+<sub>Hosted on a free plan; the first load may take up to a minute.</sub>
 
-**[Climbex](https://climbex.gamer.gd)** &nbsp;·&nbsp; PHP, MySQL, PayMongo<br>
-School project with my groupmate. A marketplace where Mobile Legends players hire verified pilots, and the payment is held until the climb is done.<br>
-[live demo](https://climbex.gamer.gd)
+**[Climbex](https://climbex.gamer.gd)** &nbsp;·&nbsp; PHP 8, MySQL, PayMongo<br>
+Service marketplace (team of 2) with customer, provider and admin dashboards, online payments held until the customer confirms, live chat and ID verification.<br>
+[Live demo](https://climbex.gamer.gd)
 
 **[Portfolio](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/)** &nbsp;·&nbsp; React, Vite<br>
-My site. Black and white, light and dark mode, works on phones.<br>
-[visit](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/) · [code](https://github.com/jesrielpandan26-svg/JESRIEL-portfolio)
+Responsive personal site with light and dark themes, deployed automatically with GitHub Actions.<br>
+[Visit site](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/) · [Source code](https://github.com/jesrielpandan26-svg/JESRIEL-portfolio)
 
 **[Who Wants to Be a Billionaire](https://github.com/jesrielpandan26-svg/-who-wants-to-be-a-billionaire-console-game)** &nbsp;·&nbsp; Java<br>
-A quiz game in the console. One of my first projects.
+Console quiz game built with core Java.
 
-### what i use
+## Tech Stack
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,python,flask,java,mysql,git,github,vscode&perline=13" alt="HTML, CSS, JavaScript, React, PHP, Laravel, Python, Flask, Java, MySQL, Git, GitHub, VS Code">
 
-### say hi
+## Contact
 
-open to internships and small projects.<br>
-[email](mailto:jesrielpandan26@gmail.com) · [linkedin](https://www.linkedin.com/in/jesriel-dave-pandan-a79165453/) · [portfolio](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/)
+[Email](mailto:jesrielpandan26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jesriel-dave-pandan-a79165453/) · [Portfolio](https://jesrielpandan26-svg.github.io/JESRIEL-portfolio/)
